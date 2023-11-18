@@ -6,7 +6,7 @@ Compatibility: RinBot is designed to fully support ArchiSteamFarm on Windows, Li
 
 Latest Release: As of August 22, 2023, the latest release version of RinBot is v1.0.4.
 
-Contributors: The project has contributions from three individuals: MashiroSA 緋, renovate[bot], and htxzdfunny Aw Cat.
+Contributors: The project started from @MashiroSA.
 
 Programming Language: The entire codebase of RinBot is written in C#.
 
