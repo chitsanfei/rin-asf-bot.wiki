@@ -1,15 +1,18 @@
-# 快速创建ASF机器人指南
+# 快速创建ASF RinBot
 
 ## 第1步：下载ASF
 - 从 [ASF发布页面](https://github.com/JustArchiNET/ArchiSteamFarm/releases)下载适合插件版本的ASF，通常最新版本没有问题。
+- 从 [RinBot发布界面](https://github.com/MashiroSA/rin-asf-bot/releases)下载最新版本的插件。
 
 ## 第2步：解压文件
-- 将下载的文件解压到您的服务器目录。
+- 将下载的ASF文件解压到您的服务器目录。（如果是linux通常是/ASF-linux-x64，如果是windows通常是/ASF-win-x64）
 
 ## 第3步：配置
 - 导航至ASF的 `config` 目录。
 - 为您的机器人创建一个JSON配置文件，例如 `Bot.json`。
 - 为您的ASF创建一个`ASF.json`
+- 导航至ASF的 `plugins` 目录。
+- 将插件放置在里面。（插件的名字通常叫`ArchiSteamFarm.CustomPlugins.Rin.dll`）
 
 ## 第4步：编辑配置文件
 - 用文本编辑器打开 `Bot.json`。
@@ -38,14 +41,17 @@
 ```
 
 ## 第5步：启动ASF
+### 对于Linux
 - 运行 `./ArchiSteamFarm` 文件。
 ```
 Screen -S ASF
 ./ArchiSteamFarm
 ```
-- ASF将启动并使用提供的凭据登录Steam。
+### 对于Windows
+- 直接运行ArchiSteamFarm.exe
 
 ## 第6步：机器人管理
+- ASF将启动并在第一次询问账户凭据登录Steam，后续不需要再输入密码，除非凭据过期。
 - 使用ASF控制台或通过Steam聊天来管理您的机器人。
 
 # 另请参阅
