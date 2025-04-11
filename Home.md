@@ -6,7 +6,7 @@ Functionality: The bot can post anime pictures in Steam group chats and private 
 
 Compatibility: RinBot is designed to fully support ArchiSteamFarm on Windows, Linux, and MacOS. However, it is only compatible with specific versions of ASF, and the developers notify users of the supported versions with each new release.
 
-Contributors: The project started from @MashiroSA.
+Contributors: The project started from @chitsanfei
 
 Programming Language: The entire codebase of RinBot is written in C#.
 
